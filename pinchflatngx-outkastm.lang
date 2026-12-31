@@ -1,0 +1,181 @@
+[en-us]
+name = "Pinchflat-NGX"
+auth = "TheBadFella"
+descript = "Self-hosted YouTube media manager and automated downloader powered by yt-dlp and ffmpeg with a Material 3 AMOLED UI, Plex/Jellyfin organization, and podcast RSS feeds."
+release_note = "Bundles Pinchflat-NGX v2026.12.1 from official GitHub Container Registry (ghcr.io) image"
+important = "1. Runs as Docker container pinchflatngx-outkastm on port 3285 (UID/GID 1000:1000)<br/>2. Persistent config and downloads are stored under the app's DockerAppData folder (/config and /downloads)<br/>3. Open http://NAS_IP:3285 to add YouTube sources and configure media profiles"
+
+[de-de]
+name = "Pinchflat-NGX"
+auth = "TheBadFella"
+descript = "Selbstgehosteter YouTube-Medienmanager und automatischer Downloader auf Basis von yt-dlp und ffmpeg mit Material-3-AMOLED-Oberfläche, Plex/Jellyfin-Struktur und Podcast-RSS-Feeds."
+release_note = "Enthält Pinchflat-NGX v2026.12.1 vom offiziellen GitHub Container Registry (ghcr.io) Image"
+important = "1. Läuft als Docker-Container pinchflatngx-outkastm auf Port 3285 (UID/GID 1000:1000)<br/>2. Dauerhafte Konfiguration und Downloads werden im DockerAppData-Ordner der App (/config und /downloads) gespeichert<br/>3. Öffnen Sie http://NAS_IP:3285, um YouTube-Quellen hinzuzufügen und Medienprofile zu konfigurieren"
+
+[es-es]
+name = "Pinchflat-NGX"
+auth = "TheBadFella"
+descript = "Gestor multimedia de YouTube autoalojado y descargador automático basado en yt-dlp y ffmpeg con interfaz Material 3 AMOLED, organización para Plex/Jellyfin y canales RSS de pódcast."
+release_note = "Incluye Pinchflat-NGX v2026.12.1 desde la imagen oficial de GitHub Container Registry (ghcr.io)"
+important = "1. Se ejecuta como contenedor Docker pinchflatngx-outkastm en el puerto 3285 (UID/GID 1000:1000)<br/>2. La configuración y las descargas persistentes se guardan en la carpeta DockerAppData de la app (/config y /downloads)<br/>3. Abra http://NAS_IP:3285 para añadir fuentes de YouTube y configurar perfiles multimedia"
+
+[fr-fr]
+name = "Pinchflat-NGX"
+auth = "TheBadFella"
+descript = "Gestionnaire multimédia YouTube auto-hébergé et téléchargeur automatique propulsé par yt-dlp et ffmpeg, avec interface Material 3 AMOLED, organisation Plex/Jellyfin et flux RSS de podcasts."
+release_note = "Intègre Pinchflat-NGX v2026.12.1 depuis l'image officielle GitHub Container Registry (ghcr.io)"
+important = "1. S'exécute dans le conteneur Docker pinchflatngx-outkastm sur le port 3285 (UID/GID 1000:1000)<br/>2. La configuration et les téléchargements persistants sont stockés dans le dossier DockerAppData de l'app (/config et /downloads)<br/>3. Ouvrez http://NAS_IP:3285 pour ajouter des sources YouTube et configurer vos profils média"
+
+[hu-hu]
+name = "Pinchflat-NGX"
+auth = "TheBadFella"
+descript = "Önállóan üzemeltetett YouTube médiakezelő és automatikus letöltő yt-dlp és ffmpeg alapokon, Material 3 AMOLED felülettel, Plex/Jellyfin rendezéssel és podcast RSS feedekkel."
+release_note = "A hivatalos GitHub Container Registry (ghcr.io) képfájlból származó Pinchflat-NGX v2026.12.1 verziót tartalmazza"
+important = "1. A pinchflatngx-outkastm Docker-konténerként fut a 3285-ös porton (UID/GID 1000:1000)<br/>2. A beállítások és letöltések az alkalmazás DockerAppData mappájában (/config és /downloads) tárolódnak<br/>3. Nyissa meg a http://NAS_IP:3285 címet YouTube-források és médiaprofilok beállításához"
+
+[it-it]
+name = "Pinchflat-NGX"
+auth = "TheBadFella"
+descript = "Gestore multimediale YouTube self-hosted e downloader automatico basato su yt-dlp e ffmpeg con interfaccia Material 3 AMOLED, organizzazione Plex/Jellyfin e feed RSS podcast."
+release_note = "Include Pinchflat-NGX v2026.12.1 dall'immagine ufficiale GitHub Container Registry (ghcr.io)"
+important = "1. Viene eseguito come container Docker pinchflatngx-outkastm sulla porta 3285 (UID/GID 1000:1000)<br/>2. Configurazione e download persistenti sono salvati nella cartella DockerAppData dell'app (/config e /downloads)<br/>3. Apri http://NAS_IP:3285 per aggiungere sorgenti YouTube e configurare i profili multimediali"
+
+[ja-jp]
+name = "Pinchflat-NGX"
+auth = "TheBadFella"
+descript = "yt-dlpとffmpegを搭載したセルフホスト型YouTubeメディア管理・自動ダウンローダー。Material 3 AMOLED UI、Plex/Jellyfin向け整理、ポッドキャストRSSフィードに対応します。"
+release_note = "公式 GitHub Container Registry (ghcr.io) イメージの Pinchflat-NGX v2026.12.1 を同梱"
+important = "1. Dockerコンテナ pinchflatngx-outkastm としてポート3285（UID/GID 1000:1000）で動作します<br/>2. 設定とダウンロードはアプリのDockerAppDataフォルダー（/config および /downloads）に保存されます<br/>3. http://NAS_IP:3285 を開いてYouTubeソースとメディアプロファイルを設定してください"
+
+[ko-kr]
+name = "Pinchflat-NGX"
+auth = "TheBadFella"
+descript = "yt-dlp와 ffmpeg 기반의 셀프 호스팅 YouTube 미디어 관리자 및 자동 다운로더로, Material 3 AMOLED UI, Plex/Jellyfin 정리 및 팟캐스트 RSS 피드를 제공합니다."
+release_note = "공식 GitHub Container Registry (ghcr.io) 이미지의 Pinchflat-NGX v2026.12.1 포함"
+important = "1. 포트 3285(UID/GID 1000:1000)에서 pinchflatngx-outkastm Docker 컨테이너로 실행됩니다<br/>2. 설정과 다운로드 파일은 앱의 DockerAppData 폴더(/config 및 /downloads)에 저장됩니다<br/>3. http://NAS_IP:3285 에서 YouTube 소스를 추가하고 미디어 프로필을 설정하세요"
+
+[pl-pl]
+name = "Pinchflat-NGX"
+auth = "TheBadFella"
+descript = "Samodzielnie hostowany menedżer mediów YouTube i automatyczny downloader oparty na yt-dlp i ffmpeg z interfejsem Material 3 AMOLED, organizacją dla Plex/Jellyfin i kanałami RSS podcastów."
+release_note = "Zawiera Pinchflat-NGX v2026.12.1 z oficjalnego obrazu GitHub Container Registry (ghcr.io)"
+important = "1. Działa jako kontener Docker pinchflatngx-outkastm na porcie 3285 (UID/GID 1000:1000)<br/>2. Konfiguracja i pobrane pliki są zapisywane w folderze DockerAppData aplikacji (/config oraz /downloads)<br/>3. Otwórz http://NAS_IP:3285, aby dodać źródła YouTube i skonfigurować profile mediów"
+
+[pt-pt]
+name = "Pinchflat-NGX"
+auth = "TheBadFella"
+descript = "Gestor multimédia YouTube auto-hospedado e descarregador automático com yt-dlp e ffmpeg, interface Material 3 AMOLED, organização para Plex/Jellyfin e feeds RSS de podcast."
+release_note = "Inclui Pinchflat-NGX v2026.12.1 a partir da imagem oficial do GitHub Container Registry (ghcr.io)"
+important = "1. Executa como contentor Docker pinchflatngx-outkastm na porta 3285 (UID/GID 1000:1000)<br/>2. A configuração e as transferências persistentes são guardadas na pasta DockerAppData da aplicação (/config e /downloads)<br/>3. Abra http://NAS_IP:3285 para adicionar fontes do YouTube e configurar perfis multimédia"
+
+[ru-ru]
+name = "Pinchflat-NGX"
+auth = "TheBadFella"
+descript = "Самостоятельно размещаемый медиаменеджер и автозагрузчик YouTube на базе yt-dlp и ffmpeg с интерфейсом Material 3 AMOLED, организацией для Plex/Jellyfin и RSS-лентами подкастов."
+release_note = "Включает Pinchflat-NGX v2026.12.1 из официального образа GitHub Container Registry (ghcr.io)"
+important = "1. Работает как Docker-контейнер pinchflatngx-outkastm на порту 3285 (UID/GID 1000:1000)<br/>2. Настройки и загрузки сохраняются в папке DockerAppData приложения (/config и /downloads)<br/>3. Откройте http://NAS_IP:3285, чтобы добавить источники YouTube и настроить медиапрофили"
+
+[tr-tr]
+name = "Pinchflat-NGX"
+auth = "TheBadFella"
+descript = "yt-dlp ve ffmpeg tabanlı, Material 3 AMOLED arayüzlü, Plex/Jellyfin düzenlemesi ve podcast RSS akışları sunan kendi sunucunuzda barındırılan YouTube medya yöneticisi ve otomatik indiricisi."
+release_note = "Resmi GitHub Container Registry (ghcr.io) imajından Pinchflat-NGX v2026.12.1 sürümünü içerir"
+important = "1. 3285 numaralı bağlantı noktasında pinchflatngx-outkastm Docker kapsayıcısı olarak çalışır (UID/GID 1000:1000)<br/>2. Kalıcı yapılandırma ve indirmeler uygulamanın DockerAppData klasöründe (/config ve /downloads) saklanır<br/>3. YouTube kaynakları eklemek ve medya profillerini ayarlamak için http://NAS_IP:3285 adresini açın"
+
+[zh-cn]
+name = "Pinchflat-NGX"
+auth = "TheBadFella"
+descript = "基于 yt-dlp 与 ffmpeg 的自托管 YouTube 媒体管理与自动下载工具，具备 Material 3 AMOLED 深色界面、Plex/Jellyfin 目录整理与播客 RSS 订阅功能。"
+release_note = "打包自官方 GitHub Container Registry (ghcr.io) 镜像 Pinchflat-NGX v2026.12.1"
+important = "1. 作为 Docker 容器 pinchflatngx-outkastm 运行在 3285 端口（UID/GID 1000:1000）<br/>2. 持久化配置与下载媒体保存在应用的 DockerAppData 目录中（/config 与 /downloads）<br/>3. 访问 http://NAS_IP:3285 添加 YouTube 频道/播放列表并配置媒体规则"
+
+[zh-hk]
+name = "Pinchflat-NGX"
+auth = "TheBadFella"
+descript = "基於 yt-dlp 與 ffmpeg 的自託管 YouTube 媒體管理與自動下載工具，具備 Material 3 AMOLED 深色介面、Plex/Jellyfin 目錄整理與播客 RSS 訂閱功能。"
+release_note = "封裝自官方 GitHub Container Registry (ghcr.io) 映像 Pinchflat-NGX v2026.12.1"
+important = "1. 作為 Docker 容器 pinchflatngx-outkastm 運行於 3285 埠（UID/GID 1000:1000）<br/>2. 持久化設定與下載檔案儲存在應用程式的 DockerAppData 資料夾中（/config 及 /downloads）<br/>3. 前往 http://NAS_IP:3285 新增 YouTube 來源並設定媒體規則"
+
+[cs-cz]
+name = "Pinchflat-NGX"
+auth = "TheBadFella"
+descript = "Samoobslužně hostovaný správce médií YouTube a automatický stahovač založený na yt-dlp a ffmpeg s rozhraním Material 3 AMOLED, organizací pro Plex/Jellyfin a RSS kanály podcastů."
+release_note = "Obsahuje Pinchflat-NGX v2026.12.1 z oficiálního obrazu GitHub Container Registry (ghcr.io)"
+important = "1. Běží jako Docker kontejner pinchflatngx-outkastm na portu 3285 (UID/GID 1000:1000)<br/>2. Konfigurace a stažené soubory jsou uloženy ve složce DockerAppData aplikace (/config a /downloads)<br/>3. Otevřete http://NAS_IP:3285 pro přidání zdrojů YouTube a nastavení mediálních profilů"
+
+[da-dk]
+name = "Pinchflat-NGX"
+auth = "TheBadFella"
+descript = "Selvhostet YouTube-medieadministrator og automatisk downloader drevet af yt-dlp og ffmpeg med Material 3 AMOLED-brugerflade, Plex/Jellyfin-organisering og podcast-RSS-feeds."
+release_note = "Indeholder Pinchflat-NGX v2026.12.1 fra det officielle GitHub Container Registry (ghcr.io) image"
+important = "1. Kører som Docker-containeren pinchflatngx-outkastm på port 3285 (UID/GID 1000:1000)<br/>2. Vedvarende konfiguration og downloads gemmes i appens DockerAppData-mappe (/config og /downloads)<br/>3. Åbn http://NAS_IP:3285 for at tilføje YouTube-kilder og konfigurere medieprofiler"
+
+[nl-nl]
+name = "Pinchflat-NGX"
+auth = "TheBadFella"
+descript = "Zelfgehoste YouTube-mediabeheerder en automatische downloader op basis van yt-dlp en ffmpeg met Material 3 AMOLED-interface, Plex/Jellyfin-indeling en podcast-RSS-feeds."
+release_note = "Bevat Pinchflat-NGX v2026.12.1 van de officiële GitHub Container Registry (ghcr.io) image"
+important = "1. Draait als Docker-container pinchflatngx-outkastm op poort 3285 (UID/GID 1000:1000)<br/>2. Persistente configuratie en downloads worden opgeslagen in de DockerAppData-map van de app (/config en /downloads)<br/>3. Open http://NAS_IP:3285 om YouTube-bronnen toe te voegen en mediaprofielen in te stellen"
+
+[nb-no]
+name = "Pinchflat-NGX"
+auth = "TheBadFella"
+descript = "Selvhostet YouTube-mediebehandler og automatisk nedlaster drevet av yt-dlp og ffmpeg med Material 3 AMOLED-grensesnitt, Plex/Jellyfin-organisering og podkast-RSS-strømmer."
+release_note = "Inkluderer Pinchflat-NGX v2026.12.1 fra offisielt GitHub Container Registry (ghcr.io) image"
+important = "1. Kjører som Docker-beholderen pinchflatngx-outkastm på port 3285 (UID/GID 1000:1000)<br/>2. Vedvarende konfigurasjon og nedlastinger lagres i appens DockerAppData-mappe (/config og /downloads)<br/>3. Åpne http://NAS_IP:3285 for å legge til YouTube-kilder og konfigurere medieprofiler"
+
+[sv-se]
+name = "Pinchflat-NGX"
+auth = "TheBadFella"
+descript = "Självhostad YouTube-mediahanterare och automatisk nedladdare driven av yt-dlp och ffmpeg med Material 3 AMOLED-gränssnitt, Plex/Jellyfin-struktur och podd-RSS-flöden."
+release_note = "Innehåller Pinchflat-NGX v2026.12.1 från den officiella GitHub Container Registry (ghcr.io) avbildningen"
+important = "1. Körs som Docker-containern pinchflatngx-outkastm på port 3285 (UID/GID 1000:1000)<br/>2. Beständig konfiguration och nedladdningar lagras i appens DockerAppData-mapp (/config och /downloads)<br/>3. Öppna http://NAS_IP:3285 för att lägga till YouTube-källor och konfigurera medieprofiler"
+
+[el-gr]
+name = "Pinchflat-NGX"
+auth = "TheBadFella"
+descript = "Αυτοφιλοξενούμενος διαχειριστής μέσων YouTube και αυτόματος downloader με yt-dlp και ffmpeg, περιβάλλον Material 3 AMOLED, οργάνωση για Plex/Jellyfin και ροές RSS podcast."
+release_note = "Περιλαμβάνει το Pinchflat-NGX v2026.12.1 από την επίσημη εικόνα του GitHub Container Registry (ghcr.io)"
+important = "1. Εκτελείται ως κοντέινερ Docker pinchflatngx-outkastm στη θύρα 3285 (UID/GID 1000:1000)<br/>2. Οι ρυθμίσεις και οι λήψεις αποθηκεύονται στον φάκελο DockerAppData της εφαρμογής (/config και /downloads)<br/>3. Ανοίξτε το http://NAS_IP:3285 για να προσθέσετε πηγές YouTube και να ρυθμίσετε προφίλ μέσων"
+
+[ro-ro]
+name = "Pinchflat-NGX"
+auth = "TheBadFella"
+descript = "Manager media YouTube auto-găzduit și descărcător automat bazat pe yt-dlp și ffmpeg, cu interfață Material 3 AMOLED, organizare pentru Plex/Jellyfin și fluxuri RSS de podcast."
+release_note = "Include Pinchflat-NGX v2026.12.1 din imaginea oficială GitHub Container Registry (ghcr.io)"
+important = "1. Rulează ca container Docker pinchflatngx-outkastm pe portul 3285 (UID/GID 1000:1000)<br/>2. Configurația și descărcările persistente sunt stocate în folderul DockerAppData al aplicației (/config și /downloads)<br/>3. Deschideți http://NAS_IP:3285 pentru a adăuga surse YouTube și a configura profiluri media"
+
+[th-th]
+name = "Pinchflat-NGX"
+auth = "TheBadFella"
+descript = "โปรแกรมจัดการสื่อและดาวน์โหลด YouTube อัตโนมัติแบบโฮสต์เองที่ใช้ yt-dlp และ ffmpeg พร้อมอินเทอร์เฟซ Material 3 AMOLED การจัดหมวดหมู่สำหรับ Plex/Jellyfin และฟีด RSS พอดแคสต์"
+release_note = "รวม Pinchflat-NGX v2026.12.1 จากอิมเมจ GitHub Container Registry (ghcr.io) อย่างเป็นทางการ"
+important = "1. ทำงานเป็นคอนเทนเนอร์ Docker pinchflatngx-outkastm บนพอร์ต 3285 (UID/GID 1000:1000)<br/>2. การตั้งค่าและไฟล์ที่ดาวน์โหลดจัดเก็บไว้ในโฟลเดอร์ DockerAppData ของแอป (/config และ /downloads)<br/>3. เปิด http://NAS_IP:3285 เพื่อเพิ่มแหล่ง YouTube และตั้งค่าโปรไฟล์สื่อ"
+
+[vi-vn]
+name = "Pinchflat-NGX"
+auth = "TheBadFella"
+descript = "Trình quản lý và tự động tải xuống nội dung YouTube tự lưu trữ dùng yt-dlp và ffmpeg với giao diện Material 3 AMOLED, sắp xếp cho Plex/Jellyfin và nguồn cấp RSS podcast."
+release_note = "Đóng gói Pinchflat-NGX v2026.12.1 từ image GitHub Container Registry (ghcr.io) chính thức"
+important = "1. Chạy dưới dạng container Docker pinchflatngx-outkastm trên cổng 3285 (UID/GID 1000:1000)<br/>2. Cấu hình và tệp tải xuống bền vững được lưu trong thư mục DockerAppData của ứng dụng (/config và /downloads)<br/>3. Mở http://NAS_IP:3285 để thêm nguồn YouTube và cấu hình hồ sơ phương tiện"
+
+[id-id]
+name = "Pinchflat-NGX"
+auth = "TheBadFella"
+descript = "Pengelola media YouTube dan pengunduh otomatis self-hosted berbasis yt-dlp dan ffmpeg dengan antarmuka Material 3 AMOLED, penataan untuk Plex/Jellyfin, serta umpan RSS podcast."
+release_note = "Menyertakan Pinchflat-NGX v2026.12.1 dari image resmi GitHub Container Registry (ghcr.io)"
+important = "1. Berjalan sebagai kontainer Docker pinchflatngx-outkastm pada port 3285 (UID/GID 1000:1000)<br/>2. Konfigurasi dan unduhan persisten disimpan di folder DockerAppData aplikasi (/config dan /downloads)<br/>3. Buka http://NAS_IP:3285 untuk menambahkan sumber YouTube dan mengatur profil media"
+
+[ar-sa]
+name = "Pinchflat-NGX"
+auth = "TheBadFella"
+descript = "مدير وسائط يوتيوب ومحمّل تلقائي مستضاف ذاتياً يعمل بواسطة yt-dlp وffmpeg بواجهة Material 3 AMOLED وتنظيم لـ Plex/Jellyfin وخلاصات بودكاست RSS."
+release_note = "يتضمن Pinchflat-NGX v2026.12.1 من صورة GitHub Container Registry (ghcr.io) الرسمية"
+important = "1. يعمل كحاوية Docker باسم pinchflatngx-outkastm على المنفذ 3285 (UID/GID 1000:1000)<br/>2. يتم حفظ الإعدادات والتنزيلات الدائمة في مجلد DockerAppData الخاص بالتطبيق (/config و /downloads)<br/>3. افتح http://NAS_IP:3285 لإضافة مصادر يوتيوب وتهيئة ملفات تعريف الوسائط"
+
+[he-il]
+name = "Pinchflat-NGX"
+auth = "TheBadFella"
+descript = "מנהל מדיה והורדות אוטומטי מ-YouTube באירוח עצמי המבוסס על yt-dlp ו-ffmpeg עם ממשק Material 3 AMOLED, ארגון ל-Plex/Jellyfin וערוצי RSS לפודקאסטים."
+release_note = "כולל את Pinchflat-NGX v2026.12.1 מתמונת GitHub Container Registry (ghcr.io) הרשמית"
+important = "1. פועל כמכולת Docker בשם pinchflatngx-outkastm בפורט 3285 (UID/GID 1000:1000)<br/>2. ההגדרות וההורדות נשמרות בתיקיית DockerAppData של האפליקציה (/config ו-/downloads)<br/>3. פתח את http://NAS_IP:3285 כדי להוסיף מקורות YouTube ולהגדיר פרופילי מדיה"
